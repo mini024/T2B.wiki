@@ -51,9 +51,13 @@ The user would get to use this app when trying to find an easier way of communic
    ImageCollectionViewCell
 ### Data Models.
    User
+
    Events
+
    Items
+   
    ...
+
 ## MVP Milestones
 ### Week 3
    Mock ups: 2 days
@@ -81,4 +85,4 @@ The user would get to use this app when trying to find an easier way of communic
   Make first time using tutorial
   Test & Edit 
 ### Week 8
-   **Prepare for uploading to App Store**
+   Prepare for uploading to App Store
