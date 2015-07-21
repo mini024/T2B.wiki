@@ -72,16 +72,16 @@ The user would get to use this app when trying to find an easier way of communic
       Create List: 1 day 
       Event Icon: 1 day
 ### Week 5
-   Saving Events and Lists in Parse: 1 day
+   Saving Events and Lists in Parse: 2 days
    Invite Friends (Facebook Connection, Contacts, Email) : 2 days
    Tagging in items (Saving Tags) : 1 day
-   Handeling RSVP of each event and user (Friends Going): 1 day
    Get 5 persons to use it.
 ### Week 6
+  Handeling RSVP of each event and user (Friends Going): 1 day
   Fix bugs if found in Week 5: 1 day
   Profile View: 2 day
-  Implementing map : 2 days
 ### Week 7
+  Implementing map : 2 days
   Make first time using tutorial
   Test & Edit 
 ### Week 8
