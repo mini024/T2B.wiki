@@ -73,8 +73,9 @@ The user would get to use this app when trying to find an easier way of communic
       Event Icon: 1 day
 ### Week 5
    Saving Events and Lists in Parse: 2 days
-   Invite Friends (Facebook Connection, Contacts, Email) : 2 days
+   Invite Friends (SMS, Email) : 1 day
    Tagging in items (Saving Tags) : 1 day
+   Parse Login: 1 day 
    Get 5 persons to use it.
 ### Week 6
   Handeling RSVP of each event and user (Friends Going): 1 day
